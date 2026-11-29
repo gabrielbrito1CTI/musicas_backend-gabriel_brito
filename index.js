@@ -39,7 +39,7 @@ app.post("/cadastrar", (request, response) => {
             return
         }
 
-        response.status(201).json({ mensagem: "Música cadastrada com sucesso!" })
+        response.status(201).json({ mensagem: "Música cadastrada com sucesso" })
     })
 })
 
